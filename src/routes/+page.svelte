@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount } from "svelte";
-	import { justifyVerse } from "$lib/justify-verse";
-	import type { DictionaryEntry, ReturnLine } from "$lib/types";
-	import snapshotLines from "$lib/snapshot.json";
+	import { justifyVerse } from "#lib/justify-verse.ts";
+	import type { DictionaryEntry, ReturnLine } from "#lib/types.ts";
+	import snapshotLines from "#lib/snapshot.json";
 	import { SvelteMap, SvelteURLSearchParams } from "svelte/reactivity";
 
 	const dictionaryApiUrl = "https://steingass.theobeers.com/api/entries";
@@ -263,9 +263,9 @@
 	>
 		<div class="mx-auto flex max-w-3xl items-center gap-4 px-4 py-3 font-sans text-sm">
 			<div class="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1">
-				<span
-					>Line <code class="text-pink-800">{getStoryLineNumber(selectedLine)}</code> (in-story)</span
-				>
+				<span>
+					Line <code class="text-pink-800">{getStoryLineNumber(selectedLine)}</code> (in-story)
+				</span>
 
 				<span>
 					<span aria-hidden="true" class="me-2 font-bold text-gray-500">•</span>
@@ -390,8 +390,8 @@
 							rel="noreferrer"
 							class="text-blue-800 hover:underline"
 						>
-							see all</a
-						>.
+							see all
+						</a>.
 					</p>
 				{/if}
 			{/if}
